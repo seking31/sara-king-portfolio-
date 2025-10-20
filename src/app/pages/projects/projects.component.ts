@@ -3,9 +3,7 @@ import { CommonModule } from '@angular/common';
 
 interface Project {
   title: string;
-  description: string;
   link: string;
-  icon: string;
 }
 
 @Component({
@@ -19,16 +17,8 @@ interface Project {
       <div class="grid">
         <div class="card" *ngFor="let p of projects">
           <a [href]="p.link" target="_blank" rel="noopener noreferrer">
-            <div class="icon" *ngIf="p.icon">
-              <img *ngIf="p.icon.startsWith('http')" [src]="p.icon" alt="" />
-              <span *ngIf="!p.icon.startsWith('http')" class="emoji">{{
-                p.icon
-              }}</span>
-            </div>
-
             <div class="content">
               <h3>{{ p.title }}</h3>
-              <p>{{ p.description }}</p>
             </div>
 
             <span class="arrow">→</span>
@@ -142,28 +132,20 @@ interface Project {
 export class ProjectsComponent {
   projects: Project[] = [
     {
-      title: 'WhatABook',
-      description: 'A full-stack MongoDB and Node.js app for book management.',
-      link: 'https://github.com/yourusername/WhatABook',
-      icon: '📚',
+      title: 'Angular Application',
+      link: 'https://github.com/seking31/Angular-2',
     },
     {
-      title: 'Portfolio Website',
-      description: 'Personal Angular portfolio site with responsive design.',
-      link: 'https://github.com/yourusername/portfolio-angular',
-      icon: '🌐',
+      title: 'Express Application',
+      link: 'https://github.com/seking31/King_8.1',
     },
     {
-      title: 'Weather Dashboard',
-      description: 'Angular app fetching live weather data via API.',
-      link: 'https://github.com/yourusername/weather-dashboard',
-      icon: '☀️',
+      title: 'REST API',
+      link: 'https://github.com/seking31/RESTFul-API',
     },
     {
-      title: 'E-Commerce Storefront',
-      description: 'Demo Angular shop featuring RxJS state management.',
-      link: 'https://github.com/yourusername/angular-storefront',
-      icon: '🛍️',
+      title: 'NoSQL',
+      link: 'https://github.com/seking31/NoSQL',
     },
   ];
 }
